@@ -18,3 +18,12 @@ expertMode = true
 [postMerge]
 path = "scripts/post-merge.sh"
 timeoutMs = 20000
+
+[[mcp.servers]]
+name = "Klavis-strata"
+url = "https://strata.klavis.ai/mcp/"
+type = "http"
+
+[[mcp.servers.headers]]
+name = "Authorization"
+value = "Bearer eyJhbGciOiJIUzI1NiJ9.eyJ1c2VySWQiOiJmMjlhZDQ0ZS0wNzFjLTQ1YzMtODA4MS0zMTNkYzE0ZWU4MjgiLCJhY2NvdW50SWQiOiI4ZDU3M2Y4YS04YzY4LTRlZWItYTEyOC05OTMxOWRmODRlMjUiLCJpc1RlYW1BY2NvdW50Ijp0cnVlLCJpYXQiOjE3ODE0NjgxMTZ9.w-uoHObZqWO1b8jyzeHolBNZOh4DDQFRbtjx1p_1cJg"
