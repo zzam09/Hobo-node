@@ -27,3 +27,11 @@ type = "http"
 [[mcp.servers.headers]]
 name = "Authorization"
 value = "Bearer eyJhbGciOiJIUzI1NiJ9.eyJ1c2VySWQiOiJmMjlhZDQ0ZS0wNzFjLTQ1YzMtODA4MS0zMTNkYzE0ZWU4MjgiLCJhY2NvdW50SWQiOiI4ZDU3M2Y4YS04YzY4LTRlZWItYTEyOC05OTMxOWRmODRlMjUiLCJpc1RlYW1BY2NvdW50Ijp0cnVlLCJpYXQiOjE3ODE0NjgxMTZ9.w-uoHObZqWO1b8jyzeHolBNZOh4DDQFRbtjx1p_1cJg"
+
+[[ports]]
+localPort = 8080
+externalPort = 8080
+
+[[ports]]
+localPort = 8081
+externalPort = 80

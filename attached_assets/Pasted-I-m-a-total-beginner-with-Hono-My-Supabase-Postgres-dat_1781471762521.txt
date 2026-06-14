@@ -1,0 +1,57 @@
+I'm a total beginner with Hono. My Supabase Postgres database is already set up — do not modify, create, or delete anything in Supabase. Use MCP or available tools to read the existing schema only.
+
+Work through these steps one at a time, explaining each step clearly in beginner-friendly language before doing it.
+
+---
+
+Step 1 — Fresh Hono Project
+Scaffold a clean new Hono project using `npx create-hono@latest` with the Node.js TypeScript template. Do not import or reference any existing repo. Keep it minimal.
+
+After scaffolding, restructure the project to match this exact folder structure before writing any other code:
+
+zamproject-backend/
+├── src/
+│   ├── db/
+│   │   ├── index.ts         # Database connection
+│   │   └── schema.ts        # Drizzle table definitions
+│   ├── routes/
+│   │   └── index.ts         # All route registrations
+│   ├── middleware/
+│   │   └── index.ts         # Global middleware (cors, logger, etc.)
+│   └── index.ts             # Main Hono app entry point
+├── .env                     # Real secrets — never committed
+├── .env.example             # Template with empty keys
+├── .gitignore               # Must include .env and node_modules
+├── drizzle.config.ts        # Drizzle ORM config
+├── package.json
+├── tsconfig.json
+└── README.md
+
+Do not deviate from this structure. Create every folder and file in this exact layout before moving on.
+
+---
+
+Step 2 — Inspect the Database
+Use MCP or available tools to connect to my Supabase Postgres database and read the existing tables and schema. List every table and its columns before writing any code. Do not proceed to Step 3 until you have shown me exactly what you found.
+
+---
+
+Step 3 — Set Up Drizzle ORM
+- Install these packages: drizzle-orm, postgres, dotenv, @hono/node-server, drizzle-kit
+- Create drizzle.config.ts using environment variables only — no hardcoded values ever
+- In src/db/schema.ts, define Drizzle table definitions that exactly match every table and column found in Step 2. Do not guess or invent columns — only use what was found.
+- In src/db/index.ts, set up the Drizzle + postgres connection using DATABASE_URL from .env only
+
+---
+
+Step 4 — Middleware
+In src/middleware/index.ts:
+- Set up Hono logger middleware
+- Set up CORS middleware
+- Export a function that registers all middleware on the app
+
+---
+
+Step 5 — Routes
+In src/routes/index.ts:
+- Register all routes on the
